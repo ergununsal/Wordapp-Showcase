@@ -9,6 +9,8 @@ Apply professional document formatting. Customize fonts, font sizes, colors, and
 # Typography Management
 Improve document typography and readability. Apply consistent font styles and text formatting. Control line spacing and paragraph spacing. Maintain typographic consistency throughout documents. 
 # Style Management 
-Apply built-in document styles. Customize headings, titles, subtitles, and body text. Create consistent formatting rules. Apply styles across selected content or entire documents. #Document Editing Import and edit existing Word documents. Modify text and document structure. Reformat existing content. Improve document consistency and presentation. 
+Apply built-in document styles. Customize headings, titles, subtitles, and body text. Create consistent formatting rules. Apply styles across selected content or entire documents. 
+# Document Editing
+Import and edit existing Word documents. Modify text and document structure. Reformat existing content. Improve document consistency and presentation. 
 # Project Goals 
 WordApp aims to simplify document creation and professional formatting by bringing essential document editing and styling capabilities into one application. The project focuses on: Simplicity and ease of use. Professional document presentation. Consistent typography and styling. Efficient document creation and editing. Better control over document structure and formatting. 
